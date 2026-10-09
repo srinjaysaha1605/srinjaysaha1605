@@ -32,7 +32,7 @@ A terminal-driven learning environment built around real browser cryptography pr
 
 `React` · `TypeScript` · `Web Crypto API` · `Cryptography`
 
-### `03` — [SYNAPSE AI](https://github.com/srinjaysaha1605/synapseai-personacognitivenetwork)  ·  [LIVE ↗](https://synapseai-personacognitivenetwork.netlify.app/)
+### `03` — [SYNAPSE AI](https://github.com/srinjaysaha1605/synapseai-personacognitivenetwork)  ·  [LIVE ↗](https://enter-synapseai.vercel.app/)
 **Multi-Persona Cognitive Reasoning Engine**  
 An AI workspace built around specialized reasoning modes instead of one generic chatbot. Switch personas, create custom ones, inspect their rules, stream responses, and preserve conversations.
 
