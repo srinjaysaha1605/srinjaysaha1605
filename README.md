@@ -16,6 +16,31 @@ mode:   BUILD → BREAK → REBUILD
 status: online
 ```
 
+### `SIDE QUESTS` — CARD GAMES
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>♠ <a href="https://play-bullish.vercel.app/">BULLISH <sup>LIVE ↗</sup></a></h3>
+
+<code>Texas Hold'em Poker</code>
+
+Hold every card in memory. Learn the table by heart.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>♦ <a href="https://play-anki.vercel.app/">ANKI <sup>LIVE ↗</sup></a></h3>
+
+<code>Cheat / BS</code>
+
+Bluff with conviction. Call it with confidence.
+
+</td>
+</tr>
+</table>
+
 <p><img src="assets/header-featured.svg" alt="Featured builds" width="100%" /></p>
 
 > A few things I've built, broken, rebuilt, and shipped.
