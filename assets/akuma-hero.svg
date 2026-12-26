@@ -1,19 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="AKUMA — AI and full-stack developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AKUMA — Srinjay Saha">
   <defs>
-    <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 .5H8M.5 0V8" stroke="#fff" stroke-opacity=".055"/></pattern>
-    <linearGradient id="fade" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <pattern id="akuma-hero-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+        <circle cx="1" cy="1" r="0.95" fill="#27272A" />
+      </pattern>
+      <radialGradient id="akuma-hero-fade" cx="76%" cy="50%" r="60%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72" />
+        <stop offset="65%" stop-color="#ffffff" stop-opacity="0.18" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </radialGradient>
+      <mask id="akuma-hero-mask">
+        <rect width="1200" height="320" fill="url(#akuma-hero-fade)" />
+      </mask>
+    <linearGradient id="akuma-hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060607" />
+      <stop offset="55%" stop-color="#09090B" />
+      <stop offset="100%" stop-color="#0D0D10" />
+    </linearGradient>
+    <radialGradient id="akuma-hero-glow" cx="81%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0" />
+    </radialGradient>
+    
   </defs>
-  <rect width="1200" height="470" fill="#050505"/><rect width="1200" height="470" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1200" height="42" fill="#0c0c0c" stroke="#fff" stroke-opacity=".28"/>
-  <circle cx="25" cy="21" r="6" fill="none" stroke="#fff" stroke-opacity=".55"/><circle cx="45" cy="21" r="6" fill="none" stroke="#fff" stroke-opacity=".55"/><circle cx="65" cy="21" r="6" fill="none" stroke="#fff" stroke-opacity=".55"/>
-  <text x="600" y="26" text-anchor="middle" fill="#d8d8d8" font-family="ui-monospace,Consolas,monospace" font-size="13">srinjay@akuma: ~</text>
-  <path d="M16 70h18M16 70v18M1184 70h-18M1184 70v18M16 400h18M16 400v-18M1184 400h-18M1184 400v-18" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="2"/>
-  <text x="48" y="110" fill="#d8d8d8" font-family="ui-monospace,Consolas,monospace" font-size="20">$ whoami</text>
-  <text x="48" y="225" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="104" letter-spacing="15">AKUMA</text>
-  <path d="M49 245H475" stroke="#fff" stroke-width="2"/><text x="49" y="288" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="22" font-weight="700" letter-spacing="7">AI &amp; FULL-STACK DEVELOPER</text>
-  <text x="49" y="327" fill="#b8b8b8" font-family="ui-monospace,Consolas,monospace" font-size="15">I build things that sit somewhere between useful software</text><text x="49" y="350" fill="#b8b8b8" font-family="ui-monospace,Consolas,monospace" font-size="15">and experiments that probably shouldn't exist.</text>
-  <text x="49" y="389" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="19" letter-spacing="5">&gt; BUILD. BREAK. REBUILD. █</text>
-  <rect x="747" y="103" width="405" height="202" fill="#060606" fill-opacity=".86" stroke="#fff" stroke-opacity=".32"/><text x="772" y="130" fill="#aaa" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="4">SYSTEM</text>
-  <g font-family="ui-monospace,Consolas,monospace" font-size="15"><text x="772" y="169" fill="#fff">[ OK ]</text><text x="838" y="169" fill="#aaa">name</text><text x="900" y="169" fill="#fff">Srinjay Saha</text><text x="772" y="201" fill="#fff">[ OK ]</text><text x="838" y="201" fill="#aaa">role</text><text x="900" y="201" fill="#fff">MCA · AI/ML · Full-Stack</text><text x="772" y="233" fill="#fff">[ OK ]</text><text x="838" y="233" fill="#aaa">focus</text><text x="900" y="233" fill="#fff">AI × Web × Systems</text><text x="772" y="265" fill="#fff">[ ON ]</text><text x="838" y="265" fill="#aaa">status</text><text x="900" y="265" fill="#fff">online ●</text></g>
-  <rect y="400" width="1200" height="70" fill="url(#fade)"/>
+
+  <rect width="1200" height="320" rx="12" fill="url(#akuma-hero-bg)" />
+  <rect width="1200" height="320" rx="12" fill="url(#akuma-hero-glow)" />
+  <rect width="1200" height="320" rx="12" fill="url(#akuma-hero-dots)" mask="url(#akuma-hero-mask)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="11.25" fill="none" stroke="#222226" stroke-width="1.25" />
+
+  
+  <g stroke="#3F3F46" stroke-width="1.25" fill="none" opacity="0.9">
+    <path d="M 20 32 L 20 20 L 32 20" />
+    <path d="M 1168 20 L 1180 20 L 1180 32" />
+    <path d="M 20 288 L 20 300 L 32 300" />
+    <path d="M 1168 300 L 1180 300 L 1180 288" />
+  </g>
+
+  <!-- Horizontal framing guide lines -->
+  <line x1="64" y1="68" x2="1136" y2="68" stroke="#18181B" stroke-width="1" />
+  <line x1="64" y1="252" x2="1136" y2="252" stroke="#18181B" stroke-width="1" />
+
+  <!-- Top metadata bar -->
+  <text x="64" y="49" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="2.4" fill="#A1A1AA">SRINJAY SAHA</text>
+  <text x="206" y="49" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#3F3F46">/</text>
+  <text x="226" y="49" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="1.6" fill="#71717A">MCA STUDENT · AI / ML · FULL-STACK</text>
+  <path d="M 1128 40 L 1132.5 44.5 L 1128 49 L 1123.5 44.5 Z" fill="#E11D48" class="accent-glyph" />
+  <text x="1114" y="49" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2" fill="#71717A">PROFILE README</text>
+
+  <!-- Main display wordmark -->
+  <text x="60" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="108" font-weight="800" letter-spacing="-3.5" fill="#F4F4F2">AKUMA</text>
+  <path d="M 476 103 L 485 116 L 476 129 L 467 116 Z" fill="#E11D48" class="accent-glyph" />
+
+  <!-- Single crisp thesis line -->
+  <text x="64" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="400" fill="#A1A1AA">Useful software, and experiments that probably shouldn&#39;t exist.</text>
+
+  <!-- Bottom metadata strip -->
+  <text x="64" y="280" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2.1" fill="#71717A">INDIA</text>
+  <text x="134" y="280" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#3F3F46">·</text>
+  <text x="154" y="280" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2.1" fill="#A1A1AA">AI × WEB × SYSTEMS</text>
+  <text x="1136" y="280" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2" fill="#71717A">BULLISH · ANKI · LABS</text>
+
+  <!-- Right architectural geometric emblem (nod to card suits + generative geometry) -->
+  <g>
+    <circle cx="965" cy="160" r="88" fill="none" stroke="#1E1E22" stroke-width="1" />
+    <g class="orbit-ring">
+      <circle cx="965" cy="160" r="76" fill="none" stroke="#2D2D34" stroke-width="1" stroke-dasharray="4 10" />
+      <circle cx="965" cy="84" r="3" fill="#E11D48" />
+    </g>
+    <g class="orbit-rev">
+      <rect x="910" y="105" width="110" height="110" rx="10" fill="none" stroke="#27272A" stroke-width="1" transform="rotate(45 965 160)" />
+    </g>
+
+    <!-- Back playing card wireframe -->
+    <g transform="translate(946 154) rotate(-14)">
+      <rect x="-42" y="-60" width="84" height="120" rx="8" fill="#0B0B0D" stroke="#2E2E35" stroke-width="1.2" />
+      <rect x="-34" y="-52" width="68" height="104" rx="4" fill="none" stroke="#1E1E23" stroke-width="0.9" stroke-dasharray="3 3" />
+      <path d="M 0 -16.099999999999998
+    C 4.8999999999999995 -7.700000000000001, 15.400000000000002 -1.4000000000000001, 14 5.88
+    C 12.88 11.9, 5.6000000000000005 12.88, 1.9600000000000002 8.12
+    L 3.9200000000000004 14.700000000000001
+    L -3.9200000000000004 14.700000000000001
+    L -1.9600000000000002 8.12
+    C -5.6000000000000005 12.88, -12.88 11.9, -14 5.88
+    C -15.400000000000002 -1.4000000000000001, -4.8999999999999995 -7.700000000000001, 0 -16.099999999999998 Z" fill="#E4E4E7" opacity="0.88" />
+    </g>
+
+    <!-- Front playing card wireframe -->
+    <g transform="translate(984 166) rotate(12)">
+      <rect x="-42" y="-60" width="84" height="120" rx="8" fill="#0F0F12" stroke="#45454E" stroke-width="1.35" />
+      <path d="M -26 -48 L -21.5 -42 L -26 -36 L -30.5 -42 Z" fill="#E11D48" />
+      <path d="M 0 -23 L 17 0 L 0 23 L -17 0 Z" fill="none" stroke="#E11D48" stroke-width="1.75" />
+      <path d="M 0 -10 L 7 0 L 0 10 L -7 0 Z" fill="#E11D48" />
+      <path d="M 26 36 L 30.5 42 L 26 48 L 21.5 42 Z" fill="#E11D48" />
+    </g>
+  </g>
 </svg>

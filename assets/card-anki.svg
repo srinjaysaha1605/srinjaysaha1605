@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-label="ANKI — Cheat / BS">
+  <defs>
+    <pattern id="dots-cg-anki" width="22" height="22" patternUnits="userSpaceOnUse">
+        <circle cx="1" cy="1" r="0.85" fill="#232327" />
+      </pattern>
+      <radialGradient id="mask-grad-cg-anki" cx="82%" cy="52%" r="55%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </radialGradient>
+      <mask id="mask-cg-anki">
+        <rect width="600" height="280" fill="url(#mask-grad-cg-anki)" />
+      </mask>
+    <linearGradient id="bg-cg-anki" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070708" />
+      <stop offset="100%" stop-color="#0C0C0F" />
+    </linearGradient>
+    <radialGradient id="glow-cg-anki" cx="82%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.19" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0" />
+    </radialGradient>
+    
+  </defs>
+
+  <rect width="600" height="280" rx="12" fill="url(#bg-cg-anki)" />
+  <rect width="600" height="280" rx="12" fill="url(#glow-cg-anki)" />
+  <rect width="600" height="280" rx="12" fill="url(#dots-cg-anki)" mask="url(#mask-cg-anki)" />
+  <rect x="0.75" y="0.75" width="598.5" height="278.5" rx="11.25" fill="none" stroke="#25252A" stroke-width="1.25" />
+
+  
+  <g stroke="#3F3F46" stroke-width="1.25" fill="none" opacity="0.9">
+    <path d="M 14 23 L 14 14 L 23 14" />
+    <path d="M 577 14 L 586 14 L 586 23" />
+    <path d="M 14 257 L 14 266 L 23 266" />
+    <path d="M 577 266 L 586 266 L 586 257" />
+  </g>
+
+  <!-- Artwork zone -->
+  
+    <pattern id="card-hatch-cg-anki" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#2E2E35" stroke-width="1.2" />
+    </pattern>
+
+    <!-- Subtle deck orbit arcs -->
+    <circle cx="480" cy="140" r="108" fill="none" stroke="#1E1E22" stroke-width="1" />
+    <circle cx="480" cy="140" r="88" fill="none" stroke="#26262C" stroke-width="1" stroke-dasharray="2 7" />
+
+    <!-- Back Card: Face-down cross-hatched bluff card -->
+    <g class="card-back-cg-anki">
+      <g transform="translate(450 132) rotate(-13)">
+        <rect x="-47" y="-68" width="94" height="136" rx="10" fill="#0B0B0E" stroke="#3F3F46" stroke-width="1.25" />
+        <rect x="-39" y="-60" width="78" height="120" rx="6" fill="url(#card-hatch-cg-anki)" stroke="#27272A" stroke-width="1" />
+        <path d="M 0 -20 L 14 0 L 0 20 L -14 0 Z" fill="#0B0B0E" stroke="#52525B" stroke-width="1.4" />
+        <path d="M 0 -7 L 5 0 L 0 7 L -5 0 Z" fill="#71717A" />
+      </g>
+    </g>
+
+    <!-- Front Card: A of Diamonds (called bluff reveal) -->
+    <g class="card-front-cg-anki">
+      <g transform="translate(498 144) rotate(9)">
+        <rect x="-47" y="-68" width="94" height="136" rx="10" fill="#121114" stroke="#E11D48" stroke-opacity="0.88" stroke-width="1.5" />
+        <rect x="-41" y="-62" width="82" height="124" rx="6" fill="none" stroke="#E11D48" stroke-opacity="0.28" stroke-width="0.9" />
+        <text x="-34" y="-42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#F4F4F2">A</text>
+        <path d="M -27.5 -34.2 L -23 -28 L -27.5 -21.8 L -32 -28 Z" fill="#E11D48" />
+        <path d="M 0 -24 L 18 2 L 0 28 L -18 2 Z" fill="#E11D48" />
+        <path d="M 0 -10 L 8.5 2 L 0 14 L -8.5 2 Z" fill="#121114" />
+        <path d="M 0 -3 L 3.5 2 L 0 7 L -3.5 2 Z" fill="#E11D48" />
+        <text x="34" y="54" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#F4F4F2" transform="rotate(180 28 48)">A</text>
+      </g>
+    </g>
+  
+
+  <!-- Left editorial copy -->
+  <text x="34" y="48" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2" fill="#A1A1AA">02 · CHEAT / BS</text>
+
+  <text x="32" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.6" fill="#F4F4F2">ANKI</text>
+
+  <text x="34" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#D4D4D8">Bluff with conviction.</text>
+  <text x="34" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1AA">Call it with confidence.</text>
+
+  <line x1="34" y1="214" x2="340" y2="214" stroke="#222226" stroke-width="1" />
+
+  <text x="34" y="242" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#71717A">PRIVATE REPO</text>
+  <text x="148" y="242" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#3F3F46">·</text>
+  <text x="166" y="242" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#E11D48">PLAY IN BROWSER ↗</text>
+</svg>

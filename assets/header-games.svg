@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Card Tables">
+  <rect width="1200" height="64" rx="8" fill="#09090B" />
+  <rect x="0.6" y="0.6" width="1198.8" height="62.8" rx="7.4" fill="none" stroke="#1F1F23" stroke-width="1.2" />
+
+  <path d="M 22 25.330000000000002
+    C 24.03 28.81, 28.38 31.42, 27.8 34.436
+    C 27.336 36.93, 24.32 37.336, 22.812 35.364
+    L 23.624 38.09
+    L 20.376 38.09
+    L 21.188 35.364
+    C 19.68 37.336, 16.664 36.93, 16.2 34.436
+    C 15.620000000000001 31.42, 19.97 28.81, 22 25.330000000000002 Z" fill="#F4F4F2" />
+  <text x="44" y="36.5" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#71717A">01</text>
+  <text x="72" y="36.5" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" fill="#3F3F46">/</text>
+  <text x="90" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.8" fill="#F4F4F2">CARD TABLES</text>
+
+  <line x1="301.5" y1="32" x2="1012" y2="32" stroke="#222226" stroke-width="1" />
+
+  <text x="1156" y="36" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2" fill="#71717A">PLAYABLE BUILDS</text>
+  <circle cx="1174" cy="32" r="2.6" fill="#E11D48" />
+</svg>

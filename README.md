@@ -1,114 +1,100 @@
 <p align="center">
-  <img src="assets/akuma-hero.svg" alt="AKUMA — Srinjay Saha, AI and full-stack developer" width="100%" />
+  <img src="assets/akuma-hero.svg" alt="AKUMA — Srinjay Saha, MCA Student · AI / ML · Full-Stack" width="100%" />
 </p>
 
-```text
-$ whoami
+<p align="center">
+  <strong>Srinjay Saha</strong> &nbsp;·&nbsp; MCA Student · AI / ML · Full-Stack &nbsp;·&nbsp; <a href="https://akumasportfolio.vercel.app/">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://github.com/srinjaysaha1605?tab=repositories">Repositories ↗</a>
+</p>
 
-Srinjay Saha
-MCA Student · AI / ML · Full-Stack
+<br />
 
-I build things that sit somewhere between useful software
-and experiments that probably shouldn't exist.
+<p><img src="assets/header-games.svg" alt="Card Tables — Playable Browser Games" width="100%" /></p>
 
-focus:  AI × web × systems
-mode:   BUILD → BREAK → REBUILD
-status: online
-```
+> Two private card games kept out of public repos, hosted live so anyone can sit down and play.
 
-### `SIDE QUESTS` — CARD GAMES
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>♠ <a href="https://play-bullish.vercel.app/">BULLISH <sup>LIVE ↗</sup></a></h3>
-
-<code>Texas Hold'em Poker</code>
-
-Hold every card in memory. Learn the table by heart.
-
-</td>
-<td width="50%" valign="top">
-
-<h3>♦ <a href="https://play-anki.vercel.app/">ANKI <sup>LIVE ↗</sup></a></h3>
-
-<code>Cheat / BS</code>
-
-Bluff with conviction. Call it with confidence.
-
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://play-bullish.vercel.app/">
+        <img src="assets/card-bullish.svg" alt="BULLISH — Texas Hold'em Poker" width="100%" />
+      </a>
+      <p align="center">
+        <a href="https://play-bullish.vercel.app/"><strong>Play BULLISH ↗</strong></a> &nbsp;·&nbsp; <sub>Texas Hold'em Poker · Private Source</sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://play-anki.vercel.app/">
+        <img src="assets/card-anki.svg" alt="ANKI — Cheat / BS" width="100%" />
+      </a>
+      <p align="center">
+        <a href="https://play-anki.vercel.app/"><strong>Play ANKI ↗</strong></a> &nbsp;·&nbsp; <sub>Cheat / BS · Private Source</sub>
+      </p>
+    </td>
+  </tr>
 </table>
 
-<p><img src="assets/header-featured.svg" alt="Featured builds" width="100%" /></p>
+<br />
 
-> A few things I've built, broken, rebuilt, and shipped.
+<p><img src="assets/header-featured.svg" alt="Selected Work" width="100%" /></p>
 
-### `01` — [MORPHOS](https://github.com/srinjaysaha1605/Morphos)  ·  [LIVE ↗](https://morphos-gen.vercel.app/)
+### `01` — [MORPHOS](https://github.com/srinjaysaha1605/Morphos) · [Live ↗](https://morphos-gen.vercel.app/)
 **Generative Evolutionary Specimen Laboratory**  
-A procedural art system where mathematical organisms evolve through human selection: recursive geometry, radial symmetry, seeded randomness, crossover, mutation, and Canvas rendering. No generative AI involved.
+Procedural art system where mathematical organisms evolve through human selection: recursive geometry, radial symmetry, seeded randomness, crossover, and mutation on Canvas.
 
-`TypeScript` · `Canvas` · `Generative Systems` · `Genetic Algorithms`
+<sub>TypeScript · Canvas · Genetic Algorithms</sub>
 
-### `02` — [ENCRYPT](https://github.com/srinjaysaha1605/Encrypt)  ·  [LIVE ↗](https://encrypt-ars-cryptographica.vercel.app/)
+### `02` — [ENCRYPT](https://github.com/srinjaysaha1605/Encrypt) · [Live ↗](https://encrypt-ars-cryptographica.vercel.app/)
 **Interactive Cryptography Laboratory**  
-A terminal-driven learning environment built around real browser cryptography primitives: hashing, AES-GCM, HMAC, key derivation, CSPRNGs, public-key cryptography, signatures, certificates, and TLS.
+Terminal-driven learning environment built on real browser crypto primitives: hashing, AES-GCM, HMAC, key derivation, CSPRNGs, public-key signatures, certificates, and TLS.
 
-`React` · `TypeScript` · `Web Crypto API` · `Cryptography`
+<sub>React · TypeScript · Web Crypto API</sub>
 
-### `03` — [SYNAPSE AI](https://github.com/srinjaysaha1605/synapseai-personacognitivenetwork)  ·  [LIVE ↗](https://enter-synapseai.vercel.app/)
+### `03` — [SYNAPSE AI](https://github.com/srinjaysaha1605/synapseai-personacognitivenetwork) · [Live ↗](https://enter-synapseai.vercel.app/)
 **Multi-Persona Cognitive Reasoning Engine**  
-An AI workspace built around specialized reasoning modes instead of one generic chatbot. Switch personas, create custom ones, inspect their rules, stream responses, and preserve conversations.
+AI workspace built around specialized reasoning modes instead of one generic chat box. Switch personas, author custom rules, stream responses, and keep conversation state.
 
-`React` · `TypeScript` · `Gemini` · `Node.js` · `Express`
+<sub>React · TypeScript · Gemini · Express</sub>
 
-### `04` — [E-COMMERCE RECSYS](https://github.com/srinjaysaha1605/ecommerce-recsys)  ·  [LIVE ↗](https://ecom-customer-insights.streamlit.app/)
+### `04` — [E-COMMERCE RECSYS](https://github.com/srinjaysaha1605/ecommerce-recsys) · [Live ↗](https://ecom-customer-insights.streamlit.app/)
 **Customer Analytics & Recommendation System**  
-A full-stack ML system combining segmentation, collaborative filtering, churn prediction, and customer-lifetime-value forecasting.
+End-to-end ML pipeline combining customer segmentation, ALS collaborative filtering, churn prediction, and lifetime-value forecasting.
 
-`Python` · `Pandas` · `Scikit-learn` · `XGBoost` · `ALS` · `Streamlit`
+<sub>Python · Scikit-learn · XGBoost · ALS · Streamlit</sub>
 
-### `05` — [AI QUEST](https://github.com/srinjaysaha1605/aiquest-studyrpg)  ·  [LIVE ↗](https://aiquest-studyrpg.netlify.app/)
+### `05` — [AI QUEST](https://github.com/srinjaysaha1605/aiquest-studyrpg) · [Live ↗](https://aiquest-studyrpg.netlify.app/)
 **AI-Powered Study RPG**  
-Turns studying into an 8-bit RPG: academic topics become quests, questions become battles, and progress persists across sessions.
+Turns coursework into an 8-bit RPG where academic topics become quests, quiz prompts become battles, and progress persists across sessions.
 
-`React` · `TypeScript` · `Gemini` · `Supabase` · `Netlify`
+<sub>React · TypeScript · Gemini · Supabase</sub>
 
-> [`MORE →`](https://github.com/srinjaysaha1605?tab=repositories) — experiments, prototypes, and works in progress.
+<br />
 
-<p><img src="assets/header-stack.svg" alt="Stack" width="100%" /></p>
+<sub><a href="https://github.com/srinjaysaha1605?tab=repositories">More experiments and prototypes on GitHub →</a></sub>
 
-```text
-LANGUAGES   Python · TypeScript · JavaScript · SQL
-BUILD       React · Node.js · Vite · HTML · CSS · Tailwind CSS
-DATA        PostgreSQL · Supabase · Firebase
-AI / ML     Generative AI · NLP · RAG · Scikit-learn · XGBoost · PyTorch
-SYSTEMS     Web Crypto · Canvas · Realtime Systems · REST APIs
-TOOLING     Git · GitHub · Netlify · Vercel · Google AI Studio
-```
+<br /><br />
 
-<p><img src="assets/header-log.svg" alt="System log" width="100%" /></p>
+<p><img src="assets/header-stack.svg" alt="Technical Stack" width="100%" /></p>
 
-```text
-[ OK ] building AI-assisted applications
-[ OK ] experimenting with realtime systems
-[ OK ] exploring machine learning beyond notebooks
-[ OK ] turning mathematical ideas into interfaces
-[ OK ] learning by shipping
-[ OK ] breaking things, then rebuilding them better
+| Area | Stack |
+| :--- | :--- |
+| **Languages** | Python · TypeScript · JavaScript · SQL |
+| **Frontend** | React · Vite · Tailwind CSS · Canvas |
+| **Backend & Data** | Node.js · Express · PostgreSQL · Supabase · Firebase |
+| **AI & ML** | PyTorch · Scikit-learn · XGBoost · RAG · NLP |
+| **Systems** | Web Crypto API · Realtime Systems · REST APIs · Vercel · Netlify |
 
-[....] next experiment loading
-```
+<br />
 
-<p><img src="assets/header-connect.svg" alt="Connect" width="100%" /></p>
+<p><img src="assets/header-connect.svg" alt="Channels" width="100%" /></p>
 
 <p align="center">
-  <a href="https://github.com/srinjaysaha1605"><img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://akumasportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-050505?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/srinjaysaha1605/"><img src="https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/srinjaysaha1605"><img src="https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=F4F4F2&labelColor=09090B&color=E11D48" alt="GitHub" /></a>&nbsp;
+  <a href="https://akumasportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=F4F4F2&labelColor=09090B&color=E11D48" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/srinjaysaha1605/"><img src="https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=F4F4F2&labelColor=09090B&color=E11D48" alt="LinkedIn" /></a>
 </p>
 
+<br />
+
 <p align="center">
-  <img src="assets/akuma-footer.svg" alt="AKUMA — Build. Break. Rebuild." width="100%" />
+  <img src="assets/akuma-footer.svg" alt="AKUMA — BUILD · BREAK · REBUILD" width="100%" />
 </p>

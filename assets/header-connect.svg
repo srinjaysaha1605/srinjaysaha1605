@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img" aria-label="Connect"><rect width="1200" height="76" fill="#050505"/><path d="M0 74H1200" stroke="#fff" stroke-opacity=".75" stroke-width="2"/><text x="23" y="46" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="30" font-weight="700" letter-spacing="7">&gt; CONNECT_</text><path d="M285 37H925" stroke="#fff" stroke-opacity=".28" stroke-dasharray="2 8"/><text x="1170" y="41" text-anchor="end" fill="#aaa" font-family="ui-monospace,Consolas,monospace" font-size="14">$ ./connect</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Channels">
+  <rect width="1200" height="64" rx="8" fill="#09090B" />
+  <rect x="0.6" y="0.6" width="1198.8" height="62.8" rx="7.4" fill="none" stroke="#1F1F23" stroke-width="1.2" />
+
+  <path d="M 24 26.5 L 28 32 L 24 37.5 L 20 32 Z" fill="#E11D48" />
+  <text x="44" y="36.5" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#71717A">04</text>
+  <text x="72" y="36.5" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" fill="#3F3F46">/</text>
+  <text x="90" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.8" fill="#F4F4F2">CHANNELS</text>
+
+  <line x1="252" y1="32" x2="1062.4" y2="32" stroke="#222226" stroke-width="1" />
+
+  <text x="1156" y="36" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2" fill="#71717A">ELSEWHERE</text>
+  <circle cx="1174" cy="32" r="2.6" fill="#E11D48" />
+</svg>
